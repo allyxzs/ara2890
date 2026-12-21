@@ -1,0 +1,20 @@
+# Local-first ARA 2890 — Historian · Old Photography
+.DS_Store
+Thumbs.db
+*.local
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+# Private photograph collections and notes stay local
+private/
+notes.local.md
